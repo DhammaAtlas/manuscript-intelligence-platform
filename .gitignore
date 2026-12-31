@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+out/
+private/
+data/raw/
+*.sqlite3*
+*.traineddata
+*.png
+*.jpg
+*.tif
+*.webp
+*.zip

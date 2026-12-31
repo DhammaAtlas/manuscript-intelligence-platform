@@ -1,0 +1,370 @@
+{
+  "schema_version": "0.1.0",
+  "status": "source_evidence_only_unreviewed_transcription",
+  "generated_utc": "2026-12-31T13:47:01.551167+00:00",
+  "policy": {
+    "bounded_official_https_get_only": true,
+    "max_response_bytes": 4194304,
+    "raw_assets_not_for_public_release": true,
+    "metadata_only_manifest": true,
+    "unknown_rights_fail_closed": true,
+    "require_explicit_release_review": true,
+    "provider_rights_not_global_guarantee": true,
+    "ocr_data_generated": false,
+    "reviewed_lines": 0,
+    "alignment_claims": 0,
+    "verified_readings": 0
+  },
+  "http_receipts": [
+    {
+      "id": "openn-readme",
+      "url": "https://openn.library.upenn.edu/ReadMe.html",
+      "final_url": "https://openn.library.upenn.edu/ReadMe.html",
+      "retrieved_utc": "2026-12-31T13:46:44.555755+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 14203,
+      "sha256": "f5f93ed57b56bb9a530d8458861d64d439f564b872a4ae514e1f626ac1c3540c",
+      "etag": "\"377b-663e233ddedc8\"",
+      "last_modified": "Wed, 30 Dec 2026 23:24:04 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:44 GMT"
+    },
+    {
+      "id": "openn-technical",
+      "url": "https://openn.library.upenn.edu/TechnicalReadMe.html",
+      "final_url": "https://openn.library.upenn.edu/TechnicalReadMe.html",
+      "retrieved_utc": "2026-12-31T13:46:44.221977+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 90207,
+      "sha256": "f0e189cbdb357f65ed5a3d4fbb2b487ed3b51e90057e520b7531cf336b1ddcd9",
+      "etag": "\"1605f-663e233ecab38\"",
+      "last_modified": "Wed, 30 Dec 2026 23:24:05 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:43 GMT"
+    },
+    {
+      "id": "asu3970-catalogue",
+      "url": "https://openn.library.upenn.edu/Data/0002/html/asu3970.html",
+      "final_url": "https://openn.library.upenn.edu/Data/0002/html/asu3970.html",
+      "retrieved_utc": "2026-12-31T13:46:46.026838+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 74845,
+      "sha256": "97ab26b5771f60a8417a5cf80285d419c338285a5a9c1a785cb69110a3dccedb",
+      "etag": "\"1245d-6632a75bd9940\"",
+      "last_modified": "Mon, 21 Dec 2026 20:11:15 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:43 GMT"
+    },
+    {
+      "id": "asu4006-catalogue",
+      "url": "https://openn.library.upenn.edu/Data/0002/html/asu4006.html",
+      "final_url": "https://openn.library.upenn.edu/Data/0002/html/asu4006.html",
+      "retrieved_utc": "2026-12-31T13:46:44.461073+00:00",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 56447,
+      "sha256": "c07efbd3adc9cdf512aa77d3271bf6f0b69e01b7b78d79c3d9c2c94b4178f6cf",
+      "etag": "\"dc7f-6632a75c2dce8\"",
+      "last_modified": "Mon, 21 Dec 2026 20:11:15 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:43 GMT"
+    },
+    {
+      "id": "asu3970-tei",
+      "url": "https://openn.library.upenn.edu/Data/0002/asu3970/data/asu3970_TEI.xml",
+      "final_url": "https://openn.library.upenn.edu/Data/0002/asu3970/data/asu3970_TEI.xml",
+      "retrieved_utc": "2026-12-31T13:46:43.763550+00:00",
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": 28307,
+      "sha256": "97a41854e2737d309cd74f1f4837b685b23670a1c53c02e2aa44e74619b486e7",
+      "etag": "\"6e93-5385766967580\"",
+      "last_modified": "Sun, 24 Jul 2016 01:15:18 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:43 GMT"
+    },
+    {
+      "id": "asu4006-tei",
+      "url": "https://openn.library.upenn.edu/Data/0002/asu4006/data/asu4006_TEI.xml",
+      "final_url": "https://openn.library.upenn.edu/Data/0002/asu4006/data/asu4006_TEI.xml",
+      "retrieved_utc": "2026-12-31T13:46:53.173898+00:00",
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": 21551,
+      "sha256": "052604800b41fb0cd5bb94ea5a0dc2e90ec3acdc8d5d3c7cb0a025c40ad164e9",
+      "etag": "\"542f-5385799312bc0\"",
+      "last_modified": "Sun, 24 Jul 2016 01:29:27 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:52 GMT"
+    },
+    {
+      "id": "asu3970-image",
+      "url": "https://openn.library.upenn.edu/Data/0002/asu3970/data/web/2785_0010_web.jpg",
+      "final_url": "https://openn.library.upenn.edu/Data/0002/asu3970/data/web/2785_0010_web.jpg",
+      "retrieved_utc": "2026-12-31T13:47:00.445926+00:00",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 176567,
+      "sha256": "5db5a9e1cdc98f3c818ddc058556d7a74b390f42030db60fba69d7d98ea764ae",
+      "etag": "\"2b1b7-5385768233000\"",
+      "last_modified": "Sun, 24 Jul 2016 01:15:44 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:52 GMT",
+      "dimensions": [
+        1800,
+        587
+      ]
+    },
+    {
+      "id": "asu4006-image",
+      "url": "https://openn.library.upenn.edu/Data/0002/asu4006/data/web/2786_0009_web.jpg",
+      "final_url": "https://openn.library.upenn.edu/Data/0002/asu4006/data/web/2786_0009_web.jpg",
+      "retrieved_utc": "2026-12-31T13:46:55.964536+00:00",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 160653,
+      "sha256": "34bc51ab34b23aedf0366e4606616f7e5ad4f094e8b8aac494ba43a4953aebda",
+      "etag": "\"2738d-538579acd2880\"",
+      "last_modified": "Sun, 24 Jul 2016 01:29:54 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:52 GMT",
+      "dimensions": [
+        1800,
+        540
+      ]
+    },
+    {
+      "id": "wellcome-catalogue",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works/jdbbrykp?include=items,images",
+      "final_url": "https://api.wellcomecollection.org/catalogue/v2/works/jdbbrykp?include=items,images",
+      "retrieved_utc": "2026-12-31T13:46:52.525958+00:00",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 1425,
+      "sha256": "36caea29e4fb698ad278fa8bf089ead6597c9b0b527b75f191f9ba851dc97ab4",
+      "etag": null,
+      "last_modified": null,
+      "http_date": "Thu, 31 Dec 2026 13:46:52 GMT"
+    },
+    {
+      "id": "wellcome-guide",
+      "url": "https://developers.wellcomecollection.org/docs/iiif",
+      "final_url": "https://developers.wellcomecollection.org/docs/iiif",
+      "retrieved_utc": "2026-12-31T13:46:54.435851+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 18283,
+      "sha256": "999db2c38b770f567ffdc1dc9fcc2f3b07170eb76c40b2e21c727b56f5b98223",
+      "etag": "\"6b2a63a8-476b\"",
+      "last_modified": "Tue, 22 Dec 2026 11:48:56 GMT",
+      "http_date": "Thu, 31 Dec 2026 13:46:54 GMT"
+    },
+    {
+      "id": "wellcome-info",
+      "url": "https://iiif.wellcomecollection.org/image/L0078654/info.json",
+      "final_url": "https://iiif.wellcomecollection.org/image/L0078654/info.json",
+      "retrieved_utc": "2026-12-31T13:47:01.529398+00:00",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 1280,
+      "sha256": "a4d78489cdc55833a773a694b810da054b6d826dde0bd908f318060bc9312a32",
+      "etag": null,
+      "last_modified": null,
+      "http_date": "Thu, 31 Dec 2026 13:33:51 GMT"
+    },
+    {
+      "id": "wellcome-image",
+      "url": "https://iiif.wellcomecollection.org/image/L0078654/full/760,/0/default.jpg",
+      "final_url": "https://iiif.wellcomecollection.org/image/L0078654/full/760,/0/default.jpg",
+      "retrieved_utc": "2026-12-31T13:47:01.551167+00:00",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 14514,
+      "sha256": "9f6f82f80a6b9fc67863698d23158c36f9906a499ef3ad16517fcc5b20aab408",
+      "etag": null,
+      "last_modified": null,
+      "http_date": "Thu, 31 Dec 2026 13:34:02 GMT",
+      "dimensions": [
+        760,
+        190
+      ]
+    }
+  ],
+  "witnesses": [
+    {
+      "witness_id": "openn-asu3970",
+      "catalogue_record": "https://openn.library.upenn.edu/Data/0002/html/asu3970.html",
+      "tei": "https://openn.library.upenn.edu/Data/0002/asu3970/data/asu3970_TEI.xml",
+      "work": "Mahābodhivaṃsa",
+      "language": "pi",
+      "script": "Sinhala",
+      "date_cataloguer_assertion": "1863-06-30",
+      "rights": {
+        "images": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "metadata": "https://creativecommons.org/licenses/by/4.0/",
+        "assertion_scope": "provider states free of known copyright restrictions, not universal guarantee",
+        "licence_evidence_ids": [
+          "asu3970-catalogue",
+          "asu3970-tei",
+          "openn-readme",
+          "openn-technical"
+        ],
+        "credit": "Arizona State University Libraries; digitized and made available via University of Pennsylvania Libraries / OPenn",
+        "private_bounded_acquisition": "permitted per provider",
+        "publication": "not_authorized_for_this_project_release",
+        "training": "not_evaluated"
+      },
+      "image_asset_id": "asu3970-image",
+      "image_representation": "provider_web_jpeg_not_master",
+      "folio_group": "8v-9r",
+      "catalogue_anchor": "a8v9r",
+      "tei_surface_n": "8v-9r",
+      "presentation_canvas_id": null,
+      "presentation_status": "not_applicable_OPenn_TEI",
+      "regions": [
+        {
+          "region_id": "upper",
+          "bbox_xywh": [
+            58,
+            53,
+            1683,
+            231
+          ],
+          "folio_side": null,
+          "status": "visual_region_candidate_not_certified"
+        },
+        {
+          "region_id": "lower",
+          "bbox_xywh": [
+            51,
+            304,
+            1682,
+            231
+          ],
+          "folio_side": null,
+          "status": "visual_region_candidate_not_certified"
+        }
+      ],
+      "master": {
+        "url": "https://openn.library.upenn.edu/Data/0002/asu3970/data/master/2785_0010.tif",
+        "dimensions_catalogue": [
+          7327,
+          2393
+        ],
+        "downloaded": false,
+        "sha256": null
+      },
+      "alignment_status": "unassessed_no_same_passage_claim",
+      "ocr_status": "not_run"
+    },
+    {
+      "witness_id": "openn-asu4006",
+      "catalogue_record": "https://openn.library.upenn.edu/Data/0002/html/asu4006.html",
+      "tei": "https://openn.library.upenn.edu/Data/0002/asu4006/data/asu4006_TEI.xml",
+      "work": "Mahābodhivaṃsa",
+      "language": "pi",
+      "script": "Sinhala_candidate_review_pending",
+      "date_cataloguer_assertion": "1872-03-25",
+      "rights": {
+        "images": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "metadata": "https://creativecommons.org/licenses/by/4.0/",
+        "assertion_scope": "provider states free of known copyright restrictions, not universal guarantee",
+        "licence_evidence_ids": [
+          "asu4006-catalogue",
+          "asu4006-tei",
+          "openn-readme",
+          "openn-technical"
+        ],
+        "credit": "Arizona State University Libraries; digitized and made available via University of Pennsylvania Libraries / OPenn",
+        "private_bounded_acquisition": "permitted per provider",
+        "publication": "not_authorized_for_this_project_release",
+        "training": "not_evaluated"
+      },
+      "image_asset_id": "asu4006-image",
+      "image_representation": "provider_web_jpeg_not_master",
+      "folio_group": "4v-5r",
+      "catalogue_anchor": "a4v5r",
+      "tei_surface_n": "4v-5r",
+      "presentation_canvas_id": null,
+      "presentation_status": "not_applicable_OPenn_TEI",
+      "regions": [
+        {
+          "region_id": "upper",
+          "bbox_xywh": [
+            49,
+            49,
+            1705,
+            216
+          ],
+          "folio_side": null,
+          "status": "visual_region_candidate_not_certified"
+        },
+        {
+          "region_id": "lower",
+          "bbox_xywh": [
+            48,
+            283,
+            1701,
+            218
+          ],
+          "folio_side": null,
+          "status": "visual_region_candidate_not_certified"
+        }
+      ],
+      "master": {
+        "url": "https://openn.library.upenn.edu/Data/0002/asu4006/data/master/2786_0009.tif",
+        "dimensions_catalogue": [
+          8349,
+          2507
+        ],
+        "downloaded": false,
+        "sha256": null
+      },
+      "alignment_status": "unassessed_no_same_passage_claim",
+      "ocr_status": "not_run"
+    },
+    {
+      "witness_id": "wellcome-ws143",
+      "catalogue_record": "https://wellcomecollection.org/works/jdbbrykp",
+      "catalogue_work_id": "jdbbrykp",
+      "catalogue_image_id": "wsz7krqm",
+      "work": "Dhammacakkappavattana-sutta Sinhala sannaya",
+      "language": "si",
+      "script": "Sinhala_candidate_review_pending",
+      "date_cataloguer_assertion": null,
+      "rights": {
+        "images": "https://creativecommons.org/licenses/by/4.0/",
+        "licence_evidence_ids": [
+          "wellcome-catalogue",
+          "wellcome-guide"
+        ],
+        "credit": "Wellcome Collection, WS.143 folio 2a, L0078654",
+        "private_bounded_acquisition": "permitted open CC BY4.0 DigitalLocation",
+        "publication": "not_authorized_for_this_project_release",
+        "training": "not_evaluated"
+      },
+      "image_asset_id": "wellcome-image",
+      "image_representation": "IIIF_image_API_full_region_760px_derivative_not_master",
+      "folio_group": "2a",
+      "iiif_image_api_version": 2,
+      "iiif_image_service_id": "https://iiif.wellcomecollection.org/image/L0078654",
+      "iiif_info_evidence_id": "wellcome-info",
+      "iiif_full_dimensions": [
+        6430,
+        1616
+      ],
+      "presentation_canvas_id": null,
+      "presentation_status": "not_provided_in_catalogue_DigitalLocation_or_image_info; image-service-ID is not a canvas",
+      "regions": [
+        {
+          "region_id": "whole_folio_candidate",
+          "bbox_xywh": [
+            29,
+            26,
+            704,
+            137
+          ],
+          "folio_side": "2a_catalogue",
+          "status": "visual_region_candidate_not_certified"
+        }
+      ],
+      "alignment_status": "separate_Sinhala_paraphrase_not_Pali_variant",
+      "ocr_status": "not_run"
+    }
+  ]
+}

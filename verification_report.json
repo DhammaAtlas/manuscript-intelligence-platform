@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1.0",
+  "status": "local_synthetic_workflow_and_private_source_custody_verified",
+  "run_date_utc": "2026-12-31",
+  "source_manifest_sha256": "d4f509aee6d7b370a774b521c58a25fe4c4693c4e729b01d44f6995bdd2ba629",
+  "docs": 20,
+  "unit_tests": {
+    "passed": 33,
+    "failed": 0,
+    "seconds": "0.308",
+    "remote_ci": "not_run"
+  },
+  "historical": {
+    "exact_http_receipts": 12,
+    "images": 3,
+    "ledger_records": 34,
+    "sin_ocr_held": 3,
+    "reason": "requested_language_model_unavailable",
+    "certified_readings": 0,
+    "actual_alignments": 0,
+    "historical_text_exported": 0
+  },
+  "synthetic": {
+    "images": 2,
+    "ledger_records": 29,
+    "simulated_review_accepts": 3,
+    "alignment_candidates": 1,
+    "unreviewed_text_differences": 1,
+    "export_bytes": 1928,
+    "export_sha256": "858030c354aed9eb005746d8e554dae4911e2ba0d85bf719e37e955bbdff7366",
+    "ocr_engine": "Tesseract 5.5.0 eng synthetic Roman only",
+    "ocr_ms": [
+      107,
+      101
+    ],
+    "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "accuracy_evaluated": false
+  },
+  "browser": {
+    "status": "not_verified",
+    "reason": "Chromium wrapper target absent and Playwright bundle absent",
+    "html_escaping_tests": "passed"
+  },
+  "review": {
+    "type": "distinct_AI_adversarial_design_review_not_external_peer_review",
+    "P0_contracts_revised": [
+      "IR01",
+      "IR02",
+      "IR03",
+      "IR04",
+      "IR05",
+      "IR06"
+    ],
+    "real_reading_review": "held",
+    "remaining": [
+      "IR07",
+      "IR08",
+      "IR09",
+      "IR10",
+      "IR11",
+      "IR12"
+    ]
+  },
+  "publication": "not_attempted",
+  "raw_source_in_code": false
+}
