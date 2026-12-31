@@ -1,6 +1,11 @@
 # Manuscript Intelligence Platform — local research prototype v0.1
 
-Independent DhammaAtlas research initiative: preserve original manuscript evidence, record uncertainty, and compare readings without claiming machine-generated text is scholarly truth. **This is local code and synthetic workflow, not a published critical edition, trained Sinhala HTR engine or complete research UI.**
+Independent [**DhammaAtlas**](https://dhamma.lankaatlas.org/) & [**LankaAtlas.org**](https://lankaatlas.org/) research initiative: preserve original manuscript evidence, record uncertainty, and compare readings without claiming machine-generated text is scholarly truth. **This is local code and synthetic workflow, not a published critical edition, trained Sinhala HTR engine or complete research UI.**
+
+- **Planned Subdomain:** `manuscripts.lankaatlas.org` *(in development — track progress in this repository)*
+- **LankaAtlas Main Portal:** https://lankaatlas.org/
+- **DhammaAtlas Portal & Quote Verifier:** https://dhamma.lankaatlas.org/ ([`/verify/`](https://dhamma.lankaatlas.org/verify/))
+- **Public Read-Only MCP Endpoint (No API Key):** https://mcp.lankaatlas.org/api/mcp
 
 ## Run (Python 3.12, local)
 
@@ -42,4 +47,11 @@ python -B -m mip.ocr_benchmark \
 The prior 64-recognition synthetic print CPU baseline measured held CER 2.26%, WER15.38%; both models matched outputs on that tiny artificial corpus. Twelve separately conducted historical smoke trials remain unscored (four empty outputs). No genuine historical accuracy claim. Repository CI is unchanged, offline and synthetic-only (no model downloads or actual inference). Missing/wrong pins, invalid instrumentation and historical scope are tested as fail-closed cases. The generic ledger cannot promote historical OCR.
 
 ## Documents and verification
+
 20 required design/research docs in `docs/`, including source register, architecture, evidence/language/variant contracts, testing, costs, decisions and distinct AI design challenge (not external peer review). See `docs/19-progress-and-verification-log.md` for actually executed tests/metrics and known gaps. CI is synthetic-only, no source or model download. Pillow version pinned; local Tesseract is optional. The code archive does not contain source bytes, database, local dashboard, review export, credentials or model files. Public/remote publishing remains a separate owner choice. TEI/IIIF validation, full EN/SI interactive review, verified real human adjudication and actual OCR accuracy evaluation are future milestones.
+
+## Machine-Readable & AI Access
+
+- **Ecosystem Discovery:** [`https://lankaatlas.org/llms.txt`](https://lankaatlas.org/llms.txt) · [`https://lankaatlas.org/llms-full.txt`](https://lankaatlas.org/llms-full.txt) · [`https://lankaatlas.org/ecosystem.json`](https://lankaatlas.org/ecosystem.json) · [`https://lankaatlas.org/sitemap.xml`](https://lankaatlas.org/sitemap.xml)
+- **DhammaAtlas Discovery:** [`https://dhamma.lankaatlas.org/llms.txt`](https://dhamma.lankaatlas.org/llms.txt) · [`https://dhamma.lankaatlas.org/sitemap.xml`](https://dhamma.lankaatlas.org/sitemap.xml)
+- **Public Read-Only MCP Endpoint:** `https://mcp.lankaatlas.org/api/mcp` ([Health](https://mcp.lankaatlas.org/healthz))
