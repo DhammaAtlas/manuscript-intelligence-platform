@@ -1,0 +1,62 @@
+[
+  {
+    "repo": "tessdata_best",
+    "revision": "e2aad9b983032bb1beff9133104a67cdbb87ca4d",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/e2aad9b983032bb1beff9133104a67cdbb87ca4d/README.md",
+    "utc": "2026-12-31T14:16:45.409976+00:00",
+    "status": 200,
+    "bytes": 470,
+    "sha256": "08c87523fb799c5bae6380f6ffa1a823494ab78f63906d7255dddd7671f94a5f"
+  },
+  {
+    "repo": "tessdata_best",
+    "revision": "e2aad9b983032bb1beff9133104a67cdbb87ca4d",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/e2aad9b983032bb1beff9133104a67cdbb87ca4d/LICENSE",
+    "utc": "2026-12-31T14:16:45.387843+00:00",
+    "status": 200,
+    "bytes": 10173,
+    "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+  },
+  {
+    "repo": "tessdata_fast",
+    "revision": "65727574dfcd264acbb0c3e07860e4e9e9b22185",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/65727574dfcd264acbb0c3e07860e4e9e9b22185/README.md",
+    "utc": "2026-12-31T14:16:45.388119+00:00",
+    "status": 200,
+    "bytes": 3955,
+    "sha256": "5196105c05ef1eb4b690878ab01629f8638e4eb96202787cde345ec5bb1031a5"
+  },
+  {
+    "repo": "tessdata_fast",
+    "revision": "65727574dfcd264acbb0c3e07860e4e9e9b22185",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/65727574dfcd264acbb0c3e07860e4e9e9b22185/LICENSE",
+    "utc": "2026-12-31T14:16:45.380161+00:00",
+    "status": 200,
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "repo": "tessdata_best",
+    "revision": "e2aad9b983032bb1beff9133104a67cdbb87ca4d",
+    "path": "sin.traineddata",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/e2aad9b983032bb1beff9133104a67cdbb87ca4d/sin.traineddata",
+    "utc": "2026-12-31T14:16:54.466567+00:00",
+    "status": 200,
+    "bytes": 8282713,
+    "sha256": "1d95b36e935c8c12cc890684fad15bd3ad8d904c3a6ffa2fccb81658eabd8454"
+  },
+  {
+    "repo": "tessdata_fast",
+    "revision": "65727574dfcd264acbb0c3e07860e4e9e9b22185",
+    "path": "sin.traineddata",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/65727574dfcd264acbb0c3e07860e4e9e9b22185/sin.traineddata",
+    "utc": "2026-12-31T14:16:54.423592+00:00",
+    "status": 200,
+    "bytes": 1727413,
+    "sha256": "bc75c6df2375a30c9f7e759fa7d4b58ae3ecf9ce72668a702d01acb13e551422"
+  }
+]

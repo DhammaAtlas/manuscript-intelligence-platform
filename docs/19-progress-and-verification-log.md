@@ -27,3 +27,6 @@ This checkpoint supersedes earlier pre-implementation status above. Repo URL/bra
 - No network-facing service, no paid inference, no raw source or local reviews in code snapshot, no existing repository or schedule edits.
 
 Next: owner visibility choice and exact duplicate check; isolated code-only PR + actual remote CI; obtain separately pinned/licensed Sinhala OCR model and genuine qualified independent readers, then measured source-image feasibility and real passage overlap.
+
+## Isolated OCR candidate checkpoint
+Exact base main ea4921ddd8248587d434d86ff7c238a8674d163b. Official pin and rights registry and quote-free research metrics added, original source corpus unchanged. 43 local offline tests passed on reconstructed tree after cloud disconnect; 33 original plus 10 new. Generic unpinned OCR requests now held, optional synthetic CLI only. Reconstructed tree f013277e74d6f9eee447c15c2ca510abc60bba1f actual optional synthetic CPU run: 64/64 image/output hash matches; zero empty outputs, held CER2.26%, WER15.38%, median clean fast64 ms/best98.5 ms. No historical scans rerun. Documentation-only replay receipts appended; code untouched. No GitHub writes, history or source deployment.

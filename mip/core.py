@@ -175,39 +175,21 @@ class Store:
         with self.db:self.put('alignment',id,{'id':id,'scope':'synthetic','status':'candidate','left':side_records(l),'right':side_records(rr),'cardinality':card,'method':'ordered-codepoint-diff-v1','diffs':diffs,'interpretation':'candidate_only_not_a_verified_variant'})
         return id
     def ocr(self,region,id,lang='sin'):
-        """Actual local Tesseract baseline if installed, otherwise explicit held; no fallback."""
+        """Record a held ledger request; only isolated pinned synthetic benchmark executes OCR."""
         r,rd=self.get('region',region);asset,_=self.get('asset',r['asset_id']);self.allowed(r['asset_id'],'process');require(lang in ('sin','eng'),'baseline language unsupported');require(asset['scope']=='synthetic' or lang=='sin','historical baseline requires Sinhala-script model; no fallback');exe=shutil.which('tesseract')
         if self.db.execute('SELECT 1 FROM records WHERE kind=? AND id=?',('run',id)).fetchone():
             prev,_=self.get('run',id);require(prev['region_id']==region and prev['source_sha256']==r['source_sha256'] and prev['language']==lang,'run id conflict')
             if prev['status']=='succeeded':
+                require(asset['scope']=='synthetic','historical succeeded OCR forbidden')
                 self.get('reading',id+'.candidate');return {'status':'succeeded','candidate_id':id+'.candidate','elapsed_ms':prev['elapsed_ms'],'reused':True}
             return {'status':'held','reason':prev['reason'],'reused':True}
         def hold(reason):
             with self.db:self.put('run',id,{'id':id,'scope':asset['scope'],'region_id':region,'source_sha256':r['source_sha256'],'engine':'tesseract','language':lang,'status':'held','reason':reason})
             return {'status':'held','reason':reason}
         if not exe:return hold('tesseract_missing')
-        proc=subprocess.run([exe,'--list-langs'],capture_output=True,text=True,timeout=15);langs=proc.stdout.splitlines()
-        if lang not in [x.strip() for x in langs]:return hold('requested_language_model_unavailable')
-        # No inference on historical image with an unlicensed/unpinned model; separately reviewed model adapter deferred.
-        if asset['scope']=='historical':return hold('historical_model_rights_and_pin_not_authorized')
-        header=next((x for x in langs if 'available languages in' in x),'');match=re.search(r'"([^\"]+)"',header);model_dir=Path(match.group(1)) if match else Path('/usr/share/tesseract-ocr/5/tessdata');model=model_dir/(lang+'.traineddata')
-        if not model.is_file():return hold('model_file_not_resolved')
-        # model executable may be a distribution symlink; capture actual resolved binary hash.
-        modelsha=digest(model.read_bytes());exesha=digest(Path(exe).resolve().read_bytes());ver=subprocess.run([exe,'--version'],capture_output=True,text=True,timeout=10).stdout.splitlines()[0];import io
-        data=self.blob(asset['image_sha256']);start=time.monotonic_ns();x,y,w,h=r['xywh']
-        with tempfile.TemporaryDirectory(dir=self.root) as td:
-            crop=Path(td)/'crop.png'
-            with Image.open(io.BytesIO(data)) as im:im.crop((x,y,x+w,y+h)).save(crop)
-            csha=digest(crop.read_bytes());env=dict(os.environ,OMP_THREAD_LIMIT='1')
-            try:p=subprocess.run([exe,str(crop),'stdout','-l',lang,'--oem','1','--psm','7'],capture_output=True,timeout=OCR_TIMEOUT,env=env)
-            except subprocess.TimeoutExpired:return hold('processing_timeout')
-            if p.returncode or len(p.stdout)>RECORD_MAX//2:return hold('engine_failed_or_output_capacity')
-            try:text=p.stdout.decode('utf-8')
-            except UnicodeError:return hold('engine_output_not_utf8')
-        elapsed=(time.monotonic_ns()-start)//1_000_000
-        with self.db:self.put('run',id,{'id':id,'scope':'synthetic','region_id':region,'source_sha256':r['source_sha256'],'engine':'tesseract','version':ver,'engine_sha256':exesha,'model_sha256':modelsha,'language':lang,'parameters':['--oem','1','--psm','7','OMP_THREAD_LIMIT=1'],'crop_sha256':csha,'elapsed_ms':elapsed,'status':'succeeded','text_sha256':digest(text.encode())})
-        self.candidate(id+'.candidate',region,text,'engine-tesseract','tesseract',run=id)
-        return {'status':'succeeded','candidate_id':id+'.candidate','elapsed_ms':elapsed,'engine':ver,'model_sha256':modelsha}
+        if asset['scope']=='historical':return hold('historical_ocr_and_certification_held')
+        # Actual inference is separate, pinned, synthetic only. No ledger reading.
+        return hold('official_model_provenance_required_use_synthetic_benchmark')
     def verify(self):
         records=0;asset_count=0
         for kind,id in self.db.execute('SELECT kind,id FROM records ORDER BY kind,id'):
@@ -230,7 +212,7 @@ class Store:
                 self.get('asset',t['asset_id']);require(set(t['actions'])==ACTIONS,'rights actions drift')
                 for cid in t['capture_ids']:self.get('capture',cid)
             elif kind=='run':
-                r,_=self.get('region',t['region_id']);require(r['source_sha256']==t['source_sha256'],'run source drift')
+                r,_=self.get('region',t['region_id']);require(r['source_sha256']==t['source_sha256'],'run source drift');a,_=self.get('asset',r['asset_id']);require(t['scope']==a['scope'],'run scope drift');require(a['scope']=='synthetic' or t['status']=='held','historical OCR must remain held')
             elif kind=='review':r,rd=self.get('reading',t['reading_id']);require(rd==t['reading_digest'] and r['scope']==t['scope']=='synthetic' and t['actor']!=r['actor'] and t['identity_assurance']=='simulated_not_authenticated','review scope drift')
             elif kind=='alignment':
                 for ref in t['left']+t['right']:r,rd=self.get('reading',ref['id']);require(rd==ref['digest'],'alignment lineage drift')

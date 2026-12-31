@@ -7,7 +7,7 @@ from .sourcepins import import_pins
 
 def main():
  p=argparse.ArgumentParser(description='Local manuscript evidence slice — no publication');p.add_argument('--root',type=Path,required=True,help='Private workspace OUTSIDE the repository');sub=p.add_subparsers(dest='command',required=True)
- d=sub.add_parser('demo');d.add_argument('--actual-ocr',action='store_true',help='Run installed engine on synthetic Roman control only')
+ d=sub.add_parser('demo');d.add_argument('--actual-ocr',action='store_true',help='Record held legacy OCR request; use mip.ocr_benchmark for exact pinned synthetic OCR')
  s=sub.add_parser('import-pins');s.add_argument('--manifest',type=Path,required=True);s.add_argument('--pins',type=Path,required=True)
  sub.add_parser('verify');sub.add_parser('dashboard')
  c=sub.add_parser('correct',help='Create new correction candidate from local UTF-8 file (never approve)');c.add_argument('--id',required=True);c.add_argument('--parent',required=True);c.add_argument('--actor',required=True);c.add_argument('--text-file',type=Path,required=True)
