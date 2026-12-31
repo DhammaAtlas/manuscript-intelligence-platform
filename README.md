@@ -12,9 +12,7 @@ python -B -m unittest discover -s tests -v
 DATA_ROOT=$(mktemp -d)  # dedicated private workspace outside checkout
 python -B -m mip --root "$DATA_ROOT" demo
 python -B -m mip --root "$DATA_ROOT" verify
-# optional actual local Tesseract run on a synthetic Roman control ONLY
-OCR_ROOT=$(mktemp -d)
-python -B -m mip --root "$OCR_ROOT" demo --actual-ocr
+# Generic ledger OCR requests now remain held; see the pinned benchmark below.
 ```
 
 Open the private workspace `dashboard.html` locally, not via a published site. The dashboard references the private CAS original by file URI; no copied source images are in the repository or exported. The demo creates two synthetic witness images, original candidate and simulated correction versions, simulated distinct reviewer events, a 1:N candidate comparison and a local explicitly synthetic export. It does not certify a manuscript. CLI also supports `correct`, `review-synthetic`, `align-synthetic`, `export-synthetic`, `ocr` and `dashboard`. Review-local identity is simulated, not authentication; actual qualified independent human adjudication is a future gate.
@@ -27,7 +25,21 @@ Open the private workspace `dashboard.html` locally, not via a published site. T
 python -B -m mip --root "$PRIVATE_DATA_ROOT" import-pins --manifest config/source-manifest.json --pins "$AUTHORIZED_LOCAL_PIN_DIRECTORY"
 ```
 
-If `sin.traineddata` is not installed, `requested_language_model_unavailable` is logged; no English fallback. Historical OCR remains held even if a model is installed until its exact model licence and pin are independently authorized. No model download or paid inference. No real text certification, crosswalk, variant or export. Existing public DhammaAtlas components are read-only design references; no write integration or schedules changed.
+Historical ledger OCR remains held even with an installed model; no English fallback, real text certification, crosswalk, variant or export. Generic ledger OCR deliberately does not execute unpinned models. Earlier Roman synthetic observations are retained as engineering measurements, not model authorization. Existing public DhammaAtlas components are read-only design references; no write integration or schedules changed.
+
+## Optional pinned Sinhala synthetic CPU benchmark
+
+Use locally acquired exact README.md, LICENSE and sin.traineddata files under both model directories (tessdata_best and tessdata_fast). Official URLs, exact immutable commit, hashes, sizes and Apache-2.0 receipts appear in config/ocr-model-receipts.json and [the feasibility report](docs/21-sinhala-ocr-baseline.md). No automatic download. The runner checks exact model and licence bytes before starting any engine process, verifies font and TSV config pins, and copies checked bytes to an isolated temporary directory. It accepts no manuscript imagery or source-text input and exports metrics/digests only.
+
+```sh
+python -B -m mip.ocr_benchmark \
+  --root "$PRIVATE_BENCHMARK_ROOT" \
+  --model-root "$MODEL_ROOT" \
+  --font-root "$SINHALA_FONT_DIRECTORY" \
+  --tsv-config "$LOCAL_TESSERACT_TSV_CONFIG"
+```
+
+The prior 64-recognition synthetic print CPU baseline measured held CER 2.26%, WER15.38%; both models matched outputs on that tiny artificial corpus. Twelve separately conducted historical smoke trials remain unscored (four empty outputs). No genuine historical accuracy claim. Repository CI is unchanged, offline and synthetic-only (no model downloads or actual inference). Missing/wrong pins, invalid instrumentation and historical scope are tested as fail-closed cases. The generic ledger cannot promote historical OCR.
 
 ## Documents and verification
 20 required design/research docs in `docs/`, including source register, architecture, evidence/language/variant contracts, testing, costs, decisions and distinct AI design challenge (not external peer review). See `docs/19-progress-and-verification-log.md` for actually executed tests/metrics and known gaps. CI is synthetic-only, no source or model download. Pillow version pinned; local Tesseract is optional. The code archive does not contain source bytes, database, local dashboard, review export, credentials or model files. Public/remote publishing remains a separate owner choice. TEI/IIIF validation, full EN/SI interactive review, verified real human adjudication and actual OCR accuracy evaluation are future milestones.

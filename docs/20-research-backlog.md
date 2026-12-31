@@ -25,3 +25,5 @@ Stop conditions: provenance failure, uncertain rights, reviewer conflict, unsupp
 
 ## Review revision — 31 December 2026
 IR01–06 design-resolved but implementation verification distinct. P1 IR07–11 measured work remains, IR12 optional future integration. Genuine rights, reviewer and actual correspondence block real validation not synthetic code.
+
+OCR-5 feasibility partially complete: 64 printed synthetic recognitions and twelve unscored separate historical smoke trials. REF-3 independent gold remains unresolved; obtain rights-cleared source-specific folio images and independent palaeographic adjudication, use manuscript-disjoint held split, readable-coverage/unknown spans and precise CER/WER. No historical certification or automatic training. See docs/21-sinhala-ocr-baseline.md.

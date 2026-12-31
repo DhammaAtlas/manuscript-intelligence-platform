@@ -62,5 +62,44 @@
     ]
   },
   "publication": "not_attempted",
-  "raw_source_in_code": false
+  "raw_source_in_code": false,
+  "ocr_baseline_candidate": {
+    "base_commit": "ea4921ddd8248587d434d86ff7c238a8674d163b",
+    "status": "local_candidate_not_pushed",
+    "model_manifest_sha256": "476837a9b2f0c862463c29cf786412cbff73c90f3985e2109948351979d9f389",
+    "research_metrics_sha256": "22fcc9df3bc95f5a2e1e9f10aa7f619c554a0e21fe375b8cb45c45e34c35575f",
+    "original_research_synthetic_recognitions": 64,
+    "held_cer_numerator": 8,
+    "held_cer_denominator": 354,
+    "held_wer_numerator": 8,
+    "held_wer_denominator": 52,
+    "historical_smoke_trials": 12,
+    "historical_empty_outputs": 4,
+    "historical_independent_gold": 0,
+    "historical_accuracy": "unscored",
+    "historical_certified_readings": 0,
+    "historical_raw_recognized_text_retained": false,
+    "actual_model_download_in_code": false,
+    "ci_inference": "none_offline_gate_tests_only",
+    "local_tests": {
+      "passed": 43,
+      "failed": 0
+    },
+    "remote_ci": "not_run_candidate",
+    "reconstructed_candidate_cpu_replay": "passed",
+    "replayed_tree": "f013277e74d6f9eee447c15c2ca510abc60bba1f",
+    "replay_metrics_sha256": "62c1a8e242e4b8943807655c4ff50cdb6724b013aba348fa416d23a28952fdcf",
+    "replay_input_hash_matches": 64,
+    "replay_output_hash_matches": 64,
+    "replay_historical_trials": 0,
+    "replay_empty_outputs": 0,
+    "replay_held_clean_median_ms": {
+      "fast": 64,
+      "best": 98.5
+    },
+    "replay_held_blur_median_ms": {
+      "fast": 54.5,
+      "best": 87
+    }
+  }
 }

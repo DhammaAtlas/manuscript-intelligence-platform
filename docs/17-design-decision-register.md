@@ -57,3 +57,8 @@ All are reversible design proposals pending integration/benchmark. User already 
 - SRC-04: no training on SuttaCentral or Path Nirvana data. Even where legal PD exists, respect expressed creators' preferences, ND/synchronization conditions, and separate citation from derivative. Prefer original consented annotations on PDM/CC BY manuscript images and synthetic fixtures; clarify any additional corpus usage before action.
 - SRC-05: distinct Sinhala sample WS143 rather than relabel Pāli Sinhala-script material Sinhala. This preserves linguistic categorization and lets models be evaluated by language and script. A Sinhala paraphrase is not treated as variant in Pāli collation. Review still needed.
 - SRC-06: avoid publishing raw manuscript assets by default even where permissive. Alternative checked-in large image corpora would simplify clone but risk licensing drift, size and cultural concerns; use manifest/checksum and modest permitted sample only after rights release verification.
+
+## OCR baseline candidate
+- DD31 E: immutable model/rights pin vs unversioned OS model; explicit local provisioning rather than auto-download or paid inference. Model licences do not establish manuscript certification.
+- DD32 E: RAQM synthetic controls vs fabricated historical gold; transparent held split and code-point/word errors, confidence not accuracy.
+- DD33 E: checked-byte temp copies and metrics only; compare fast/best rather than choosing on speed alone. Historical ledger OCR held.
